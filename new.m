@@ -22,6 +22,20 @@ went to bed at 12:30 am.
 
 sleep hours: 12:30 am to 9 am
 quality: below average
+Get up at 9 am, sat for while, get ready at 10 am. Took a breakfast at 10:40 am. 
+Did a jordar mathakut bcoz of bhutdi, they were saying ki payal amne naa batavi, to pachi papa bhi bagadya ane jordar gusso kari nakhyo.
+peli bhutdi ne papa jordar bolya, pela mota ne pan bolya to hoon pn bolto hato. mathakut chali around hour.
+pachi hoon, papa, kanti kaka, jitu kaka, dhyar kaka, went to sardoi.
+sardoi na manso chokdi pr ubha hata, pachi almost 2 kalak tya j rahyo. sima na srimant ma javanu hatu etle.
+pan fua khetar ma jata rhya etle, emne natu aavu etla mate. Fadiya na ane badha saga vada emne manava mte gaya pn fua naa manya. pachi mathur vevai fua ne 
+page lagya to pn fua na manaya etle hoon emotional thai gayo, etle me vadhare gusso thai gayo, ane khasu badhu fua ne boli gayo gussa ma. 
+
+pachi davli gaya at 2 pm.
+vevar ma betha ane badhane madya.
+took a lunch at 3:30 pm.
+pachi tya besi rhyo till 5:30 pm.
+
+
 
 module dram_dut(
     input reset_n,          // Active Low 
@@ -32,6 +46,7 @@ module dram_dut(
     input [1:0] bank_sel,
     input act_cmd,
     input pre_cmd,
+    
     input ref_cmd,
     input read_cmd,
     input write_cmd,
