@@ -17,7 +17,12 @@ REached medhasan at 7:30 pm.
 Took a dinner at 8:30 pm.
 Badhane Kutumb vada ne bolavya, payal and kapda batavava mate.
 badha betha for almost more than hour.
-bhai came from modasa. 
+bhai came from modasa. used mobile for while.
+went to bed at 12:30 am.
+
+sleep hours: 12:30 am to 9 am
+quality: below average
+
 module dram_dut(
     input reset_n,          // Active Low 
     input clock,            // Clock Input is 100MHz to 400MHz     
